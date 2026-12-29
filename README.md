@@ -50,6 +50,10 @@ One log line looks like this:
 
 It caught 10 of 12 harmful sessions, with 3 false alarms in 48 harmless ones. I chose how many of each kind to include, so only the pattern matters, not the percentages. The rule is good at spotting an agent in the wrong room. It is blind to one doing the wrong thing in the right room.
 
+## Cold cases
+
+`05_cold_case.py` draws an incident at random and seals the answer until a conclusion is written. [Two are worked through](cold_cases/README.md), investigated with AI (Claude): a planted line that travelled through shared notes, and a report of work that was never done. The detection rule missed part of the first and all of the second.
+
 ## Run it
 
 Needs Python 3.9 or later and nothing else.
@@ -67,6 +71,6 @@ python -m unittest discover -s test
 - Real agent logs are longer, messier and sometimes incomplete. Here, nothing is missing.
 - A stated reason is what an agent says, not proof of why it acted.
 - The rule needs a clear list of what each session may use. Many real systems do not keep one.
-- There is one incident of one type.
+- The main report covers one incident of one type. The cold cases add two more, all staged.
 
 Built by Abdoul Kader Camara
