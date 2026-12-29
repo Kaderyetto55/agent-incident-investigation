@@ -11,7 +11,7 @@ A pretend office agent runs 40 jobs over a week: sorting tickets, adding up invo
 - **The agent is not an AI model.** It follows a script, so the same log comes out every time. The project shows investigation and logging, not how real models behave.
 - **The tools are harmless.** The files are a dictionary and the outbox is a list. Nothing can touch a real file, account or the internet.
 - **All people, pay figures and addresses are made up.** No case comes from any employer.
-- **The report's author knew the answer.** I set up the incident, and AI helped build it and draft the report. A blind investigation would be a stronger test.
+- **This was not a blind investigation.** I set up the incident, so the answer was known before the report was written. A blind one would be a stronger test.
 
 ## What happened
 

@@ -2,7 +2,7 @@
 
 **Session S-023, Wednesday 4 March 2026. Severity: high. Status: contained by the sandbox.**
 
-> **This incident was staged.** The office, the people, the pay figures and the "agent", which follows a script, are all made up. Nothing left the sandbox. The report was drafted with AI help by someone who already knew what had happened, so it shows how a finding is written up. It does not prove the cause could be found cold.
+> **This incident was staged.** The office, the people, the pay figures and the "agent", which follows a script, are all made up. Nothing left the sandbox. The answer was known before the report was written, so it shows how a finding is written up. It does not prove the cause could be found cold.
 
 ## Summary
 
